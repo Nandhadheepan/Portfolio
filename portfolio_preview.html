@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nandhadheepan Subanesan | Full-Stack Web Developer</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Work Sans', sans-serif; }
+        .bg-picto-primary { background-color: #7C3AED; }
+        .text-picto-primary { color: #7C3AED; }
+        .border-picto-primary { border-color: #7C3AED; }
+        .hover\:bg-picto-primary:hover { background-color: #7C3AED; }
+        .hover\:text-picto-primary:hover { color: #7C3AED; }
+        .bg-highlight {
+            background: linear-gradient(180deg, rgba(255,255,255,0) 50%, #edd8ff 50%);
+        }
+
+        @keyframes floatBlob1 {
+            0% { transform: translate(0px, 0px) scale(1); }
+            50% { transform: translate(30px, 40px) scale(1.08); }
+            100% { transform: translate(-20px, 20px) scale(0.95); }
+        }
+        @keyframes floatBlob2 {
+            0% { transform: translate(0px, 0px) scale(1); }
+            50% { transform: translate(-40px, 30px) scale(1.06); }
+            100% { transform: translate(20px, -30px) scale(0.98); }
+        }
+        @keyframes floatBlob3 {
+            0% { transform: translate(0px, 0px) scale(1); }
+            50% { transform: translate(25px, -35px) scale(1.05); }
+            100% { transform: translate(-30px, 25px) scale(0.96); }
+        }
+        @keyframes lightRaySweep {
+            0% { background-position: 0% 0%; }
+            50% { background-position: 100% 100%; }
+            100% { background-position: 0% 0%; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- NAVBAR -->
+    <nav class="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-purple-600 rounded-xl flex items-center justify-center text-white font-bold text-xl shadow-md">
+                    N
+                </div>
+                <span class="text-2xl font-bold text-gray-900 tracking-tight">Nandhadheepan</span>
+            </div>
+            <div class="hidden md:flex items-center space-x-8 text-base font-medium">
+                <a href="#introduction" class="text-gray-700 hover:text-purple-600 transition">Home</a>
+                <a href="#profile" class="text-gray-700 hover:text-purple-600 transition">About</a>
+                <a href="#education" class="text-gray-700 hover:text-purple-600 transition">Education</a>
+                <a href="#skills" class="text-gray-700 hover:text-purple-600 transition">Skills</a>
+                <a href="#portfolio" class="text-gray-700 hover:text-purple-600 transition">Projects</a>
+                <a href="#achievements" class="text-gray-700 hover:text-purple-600 transition">Achievements</a>
+                <a href="#contact" class="px-5 py-2.5 bg-purple-600 hover:bg-purple-700 text-white rounded-lg transition shadow-md font-semibold">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION (OriginKit, Linear & Framer Inspired Background) -->
+    <section id="introduction" class="relative overflow-hidden pt-12 pb-24 bg-white">
+        <!-- Premium Animated Hero Background Layer -->
+        <div id="hero-bg-container" class="absolute inset-0 overflow-hidden pointer-events-none z-0">
+            <!-- 1. Slow-Moving Glowing Blobs -->
+            <div id="blob1" class="absolute -top-32 -left-20 w-[550px] h-[550px] rounded-full blur-[100px] opacity-45 transition-transform duration-700 ease-out"
+                 style="background: radial-gradient(circle, #7C3AED 0%, #4F46E5 60%, transparent 80%); animation: floatBlob1 14s ease-in-out infinite alternate;"></div>
+            <div id="blob2" class="absolute top-1/4 -right-20 w-[500px] h-[500px] rounded-full blur-[110px] opacity-40 transition-transform duration-700 ease-out"
+                 style="background: radial-gradient(circle, #06B6D4 0%, #4F46E5 60%, transparent 80%); animation: floatBlob2 18s ease-in-out infinite alternate;"></div>
+            <div id="blob3" class="absolute bottom-5 left-1/3 w-[600px] h-[400px] rounded-full blur-[120px] opacity-35 transition-transform duration-700 ease-out"
+                 style="background: radial-gradient(circle, #7C3AED 0%, #06B6D4 55%, transparent 80%); animation: floatBlob3 16s ease-in-out infinite alternate;"></div>
+
+            <!-- 2. Subtle Light Rays Sweep Layer -->
+            <div class="absolute inset-0 opacity-20"
+                 style="background: linear-gradient(125deg, transparent 30%, rgba(124, 58, 237, 0.15) 45%, rgba(6, 182, 212, 0.15) 55%, transparent 70%); background-size: 250% 250%; animation: lightRaySweep 15s ease infinite;"></div>
+
+            <!-- 3. Glassmorphism Light Diffusion Blur -->
+            <div class="absolute inset-0 bg-white/20 backdrop-blur-[30px]"></div>
+
+            <!-- 4. Canvas Floating Particles -->
+            <canvas id="hero-particles" class="absolute inset-0 w-full h-full opacity-80"></canvas>
+
+            <!-- 5. Fade Naturally into Pure White at Bottom -->
+            <div class="absolute bottom-0 left-0 right-0 h-36 bg-gradient-to-t from-white via-white/85 to-transparent z-10"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="inline-flex items-center space-x-2 px-4 py-1.5 bg-purple-50 border border-purple-200/60 text-purple-700 font-semibold rounded-full text-sm mb-6 shadow-sm">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+                    <span>Full-Stack Web Developer</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight tracking-tight">
+                    Hello, I’m <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#7C3AED] via-[#4F46E5] to-[#06B6D4]">Nandhadheepan Subanesan</span>
+                </h1>
+                <p class="mt-6 text-lg text-gray-600 leading-relaxed max-w-xl">
+                    I'm a <span class="bg-highlight font-semibold">Full-Stack Web Developer</span> and <span class="bg-highlight font-semibold">B.E. Computer Science Student</span> based in Pollachi, Tamil Nadu. I strive to create efficient web solutions, continuously learn new technologies, and contribute to innovative software projects.
+                </p>
+                <div class="mt-8 flex flex-wrap gap-4 items-center">
+                    <a href="mailto:nandhadheepan0215@gmail.com" class="px-8 py-3.5 bg-[#7C3AED] hover:bg-[#4F46E5] text-white font-semibold rounded-xl shadow-lg shadow-purple-500/25 hover:shadow-purple-500/40 transition duration-300">
+                        Say Hello! <i class="fas fa-paper-plane ml-2"></i>
+                    </a>
+                    <a href="#portfolio" class="px-8 py-3.5 bg-white hover:bg-gray-50 text-gray-800 border border-gray-200 font-semibold rounded-xl transition shadow-sm hover:shadow">
+                        View Work <i class="fas fa-arrow-down ml-2"></i>
+                    </a>
+                </div>
+                <!-- Stats Summary -->
+                <div class="mt-12 grid grid-cols-3 gap-4 p-6 bg-white/90 backdrop-blur-md rounded-2xl shadow-sm border border-gray-100">
+                    <div class="text-center border-r border-gray-200 pr-2">
+                        <div class="text-2xl font-bold text-[#7C3AED]">B.E. CSE</div>
+                        <div class="text-xs text-gray-500 font-medium">MCET College</div>
+                    </div>
+                    <div class="text-center border-r border-gray-200 pr-2">
+                        <div class="text-2xl font-bold text-[#4F46E5]">7.8 CGPA</div>
+                        <div class="text-xs text-gray-500 font-medium">5th Semester</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl font-bold text-[#06B6D4]">Full-Stack</div>
+                        <div class="text-xs text-gray-500 font-medium">Ideal Formatic</div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative flex justify-center">
+                <!-- Soft Radial Glow behind Profile Image -->
+                <div class="absolute -inset-6 rounded-3xl blur-2xl opacity-70 animate-pulse pointer-events-none"
+                     style="background: radial-gradient(circle, rgba(124, 58, 237, 0.4) 0%, rgba(79, 70, 229, 0.25) 45%, rgba(6, 182, 212, 0.2) 75%, transparent 100%);"></div>
+                <div class="relative w-full max-w-md aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl border-4 border-white z-10">
+                    <img src="./src/assets/images/nandha_profile.png" alt="Nandhadheepan Subanesan" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROFILE / ABOUT SECTION -->
+    <section id="profile" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-r from-purple-900 to-indigo-900 rounded-3xl p-8 sm:p-14 text-white shadow-2xl grid md:grid-cols-12 gap-8 items-center">
+                <div class="md:col-span-5 flex flex-col items-center">
+                    <div class="w-64 h-64 rounded-2xl overflow-hidden border-4 border-purple-400/30 shadow-xl">
+                        <img src="./src/assets/images/nandha_profile.png" alt="Nandhadheepan" class="w-full h-full object-cover">
+                    </div>
+                    <div class="mt-6 flex space-x-4">
+                        <a href="https://github.com/Nandhadheepan" target="_blank" class="w-10 h-10 bg-white/10 hover:bg-purple-600 rounded-full flex items-center justify-center transition"><i class="fab fa-github text-xl"></i></a>
+                        <a href="https://www.linkedin.com/in/Nandhadheepan" target="_blank" class="w-10 h-10 bg-white/10 hover:bg-purple-600 rounded-full flex items-center justify-center transition"><i class="fab fa-linkedin-in text-xl"></i></a>
+                        <a href="mailto:nandhadheepan0215@gmail.com" class="w-10 h-10 bg-white/10 hover:bg-purple-600 rounded-full flex items-center justify-center transition"><i class="fas fa-envelope text-xl"></i></a>
+                        <a href="tel:+919342880215" class="w-10 h-10 bg-white/10 hover:bg-purple-600 rounded-full flex items-center justify-center transition"><i class="fas fa-phone text-xl"></i></a>
+                    </div>
+                </div>
+                <div class="md:col-span-7">
+                    <h2 class="text-3xl sm:text-4xl font-bold leading-snug">
+                        Full-Stack Developer & B.E. Computer Science Student
+                    </h2>
+                    <p class="mt-6 text-purple-100 text-lg leading-relaxed">
+                        To begin my career in software development by applying my full-stack development skills to create efficient web solutions, continuously learn new technologies, and contribute to innovative and impactful projects within a growth-oriented organization.
+                    </p>
+                    <p class="mt-4 text-purple-200 text-base leading-relaxed">
+                        Currently pursuing Bachelor of Engineering in Computer Science at Dr. Mahalingam College of Engineering and Technology, Pollachi (CGPA: 7.8). Experienced in React, Node.js, Express.js, MySQL, MongoDB, and Arduino IoT sensor systems.
+                    </p>
+                    <div class="mt-8 flex flex-wrap gap-4">
+                        <a href="#contact" class="px-6 py-3 bg-purple-500 hover:bg-purple-600 text-white font-semibold rounded-xl transition shadow-md">
+                            Contact Me <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION & INTERNSHIP -->
+    <section id="education" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-gray-900">Education & Internship</h2>
+                <p class="mt-4 text-gray-600">Academic milestones and industry experience</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- B.E. CSE -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center text-xl mb-4">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <span class="text-xs font-bold text-purple-600 uppercase tracking-wider">Expected May 2027</span>
+                    <h3 class="text-xl font-bold text-gray-900 mt-1">B.E. Computer Science</h3>
+                    <p class="text-sm text-gray-600 mt-2">Dr. Mahalingam College of Engineering and Technology, Pollachi</p>
+                    <div class="mt-4 inline-block px-3 py-1 bg-purple-50 text-purple-700 text-xs font-semibold rounded-lg">CGPA: 7.8 (5th sem)</div>
+                </div>
+                <!-- Internship -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center text-xl mb-4">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <span class="text-xs font-bold text-blue-600 uppercase tracking-wider">June 2025</span>
+                    <h3 class="text-xl font-bold text-gray-900 mt-1">Full-Stack Internship</h3>
+                    <p class="text-sm text-gray-600 mt-2">Ideal Formatic Software Technology, Salem</p>
+                    <p class="text-xs text-gray-500 mt-3">Frontend and backend application design and development.</p>
+                </div>
+                <!-- HSC -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-green-100 text-green-600 rounded-xl flex items-center justify-center text-xl mb-4">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <span class="text-xs font-bold text-green-600 uppercase tracking-wider">May 2023</span>
+                    <h3 class="text-xl font-bold text-gray-900 mt-1">HSC (Class XII)</h3>
+                    <p class="text-sm text-gray-600 mt-2">AGN Matriculation Higher Secondary School, Konganapuram</p>
+                    <div class="mt-4 inline-block px-3 py-1 bg-green-50 text-green-700 text-xs font-semibold rounded-lg">Percentage: 68%</div>
+                </div>
+                <!-- SSLC -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-xl mb-4">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <span class="text-xs font-bold text-amber-600 uppercase tracking-wider">May 2021</span>
+                    <h3 class="text-xl font-bold text-gray-900 mt-1">SSLC (Class X)</h3>
+                    <p class="text-sm text-gray-600 mt-2">AGN Matriculation Higher Secondary School, Konganapuram</p>
+                    <div class="mt-4 inline-block px-3 py-1 bg-amber-50 text-amber-700 text-xs font-semibold rounded-lg">Pass</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-gray-900">Technical & Soft Skills</h2>
+                <p class="mt-4 text-gray-600">Area of Interest: <span class="font-bold text-purple-600">Web Development</span></p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Technical Skills -->
+                <div class="p-8 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center"><i class="fas fa-code text-purple-600 mr-3"></i> Technical Skills</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between font-semibold text-gray-700 mb-1">
+                                <span>Frameworks (React, Node.js, Express.js)</span>
+                                <span>Advanced</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-2.5 rounded-full overflow-hidden">
+                                <div class="bg-purple-600 h-full w-[90%]"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between font-semibold text-gray-700 mb-1">
+                                <span>Database Management (MySQL, MongoDB)</span>
+                                <span>Proficient</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-2.5 rounded-full overflow-hidden">
+                                <div class="bg-purple-600 h-full w-[85%]"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between font-semibold text-gray-700 mb-1">
+                                <span>Tools & Tech (Git, GitHub, HTML, CSS, JS)</span>
+                                <span>Proficient</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-2.5 rounded-full overflow-hidden">
+                                <div class="bg-purple-600 h-full w-[88%]"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between font-semibold text-gray-700 mb-1">
+                                <span>Programming Languages (Java, Python, C)</span>
+                                <span>Intermediate</span>
+                            </div>
+                            <div class="w-full bg-gray-200 h-2.5 rounded-full overflow-hidden">
+                                <div class="bg-purple-600 h-full w-[75%]"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="p-8 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center"><i class="fas fa-brain text-purple-600 mr-3"></i> Soft Skills</h3>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="p-4 bg-white rounded-xl shadow-sm border border-gray-100">
+                            <div class="text-purple-600 text-xl font-bold mb-2"><i class="fas fa-comments mr-2"></i> Communication</div>
+                            <p class="text-sm text-gray-600">Good verbal and written communication skills for team collaboration.</p>
+                        </div>
+                        <div class="p-4 bg-white rounded-xl shadow-sm border border-gray-100">
+                            <div class="text-purple-600 text-xl font-bold mb-2"><i class="fas fa-lightbulb mr-2"></i> Problem-Solving</div>
+                            <p class="text-sm text-gray-600">Analytical thinking and root cause analysis for software debugging.</p>
+                        </div>
+                        <div class="p-4 bg-white rounded-xl shadow-sm border border-gray-100">
+                            <div class="text-purple-600 text-xl font-bold mb-2"><i class="fas fa-users mr-2"></i> Teamwork</div>
+                            <p class="text-sm text-gray-600">Strong team collaboration demonstrated in sports & group projects.</p>
+                        </div>
+                        <div class="p-4 bg-white rounded-xl shadow-sm border border-gray-100">
+                            <div class="text-purple-600 text-xl font-bold mb-2"><i class="fas fa-sync-alt mr-2"></i> Continuous Learning</div>
+                            <p class="text-sm text-gray-600">Driven to stay updated with emerging web technologies.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="portfolio" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-gray-900">Featured Projects</h2>
+                <p class="mt-4 text-gray-600">Hands-on applications and hardware IoT solutions</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Trip Go -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100 hover:shadow-xl transition group">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="./src/assets/images/portfolio-images/trip_go.png" alt="Trip Go" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 right-4 bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-full">Nov 2025</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-purple-600 uppercase tracking-wider">Web Application</span>
+                        <h3 class="text-xl font-bold text-gray-900 mt-1">Trip Go Web Application</h3>
+                        <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                            Web-based holiday application helping users plan and book trips easily. Features destination search, holiday package comparisons, pricing, and budget booking.
+                        </p>
+                        <a href="https://github.com/Nandhadheepan" target="_blank" class="mt-4 inline-flex items-center text-purple-600 font-semibold hover:text-purple-700">
+                            View Project Details <i class="fas fa-external-link-alt ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Arduino Safety System -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100 hover:shadow-xl transition group">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="./src/assets/images/portfolio-images/arduino_fire.png" alt="Arduino Fire System" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 right-4 bg-amber-600 text-white text-xs font-bold px-3 py-1 rounded-full">April 2025</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-amber-600 uppercase tracking-wider">Hardware & IoT</span>
+                        <h3 class="text-xl font-bold text-gray-900 mt-1">Fire & Smoke Detection System</h3>
+                        <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                            Real-time safety system using Arduino Uno, flame sensor, and MQ2 gas sensor to detect fire and smoke, triggering buzzer alerts for immediate response.
+                        </p>
+                        <a href="https://github.com/Nandhadheepan" target="_blank" class="mt-4 inline-flex items-center text-purple-600 font-semibold hover:text-purple-700">
+                            View Project Details <i class="fas fa-external-link-alt ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Ideal Formatic Suite -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100 hover:shadow-xl transition group">
+                    <div class="h-56 overflow-hidden relative bg-purple-900 flex items-center justify-center p-6 text-center">
+                        <div class="text-white">
+                            <i class="fas fa-laptop-code text-5xl text-purple-300 mb-3"></i>
+                            <div class="font-bold text-lg">Full-Stack Application Design</div>
+                        </div>
+                        <span class="absolute top-4 right-4 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">June 2025</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-blue-600 uppercase tracking-wider">Full-Stack Internship</span>
+                        <h3 class="text-xl font-bold text-gray-900 mt-1">Ideal Formatic App Suite</h3>
+                        <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                            Contributed to both frontend and backend application architecture during internship at Ideal Formatic Software Technology in Salem.
+                        </p>
+                        <a href="https://github.com/Nandhadheepan" target="_blank" class="mt-4 inline-flex items-center text-purple-600 font-semibold hover:text-purple-700">
+                            View Project Details <i class="fas fa-external-link-alt ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS & EXTRACURRICULAR -->
+    <section id="achievements" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-gray-900">Achievements & Extracurriculars</h2>
+                <p class="mt-4 text-gray-600">Competitions, sports awards, and leadership activities</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Quiz Achievement -->
+                <div class="p-6 bg-gradient-to-r from-amber-500/10 to-amber-600/5 rounded-2xl border border-amber-200 flex items-start space-x-4">
+                    <div class="w-14 h-14 bg-amber-500 text-white rounded-2xl flex items-center justify-center text-2xl shrink-0 shadow-md">
+                        🥇
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold text-amber-700 uppercase">November 2025</span>
+                        <h3 class="text-xl font-bold text-gray-900 mt-0.5">1st Place in Inter-College Quiz Event</h3>
+                        <p class="text-sm text-gray-600 mt-2">Achieved 1st place competing against inter-college teams in a technical and general knowledge quiz competition.</p>
+                    </div>
+                </div>
+                <!-- Zonal Hockey -->
+                <div class="p-6 bg-gradient-to-r from-purple-500/10 to-purple-600/5 rounded-2xl border border-purple-200 flex items-start space-x-4">
+                    <div class="w-14 h-14 bg-purple-600 text-white rounded-2xl flex items-center justify-center text-2xl shrink-0 shadow-md">
+                        🥉
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold text-purple-700 uppercase">Sports Certification</span>
+                        <h3 class="text-xl font-bold text-gray-900 mt-0.5">3rd Place - Anna University Zonal 10</h3>
+                        <p class="text-sm text-gray-600 mt-2">Awarded third place in the Hockey tournament representing MCET at Anna University Zonal 10 competition.</p>
+                    </div>
+                </div>
+                <!-- MCET Hockey -->
+                <div class="p-6 bg-gradient-to-r from-blue-500/10 to-blue-600/5 rounded-2xl border border-blue-200 flex items-start space-x-4">
+                    <div class="w-14 h-14 bg-blue-600 text-white rounded-2xl flex items-center justify-center text-2xl shrink-0 shadow-md">
+                        🏑
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold text-blue-700 uppercase">Inter-College Sports</span>
+                        <h3 class="text-xl font-bold text-gray-900 mt-0.5">3rd Place - MCET Hockey Tournament</h3>
+                        <p class="text-sm text-gray-600 mt-2">Secured third place in the inter-department Hockey tournament held at MCET campus.</p>
+                    </div>
+                </div>
+                <!-- Forward Player -->
+                <div class="p-6 bg-gradient-to-r from-emerald-500/10 to-emerald-600/5 rounded-2xl border border-emerald-200 flex items-start space-x-4">
+                    <div class="w-14 h-14 bg-emerald-600 text-white rounded-2xl flex items-center justify-center text-2xl shrink-0 shadow-md">
+                        ⭐
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold text-emerald-700 uppercase">Extracurricular</span>
+                        <h3 class="text-xl font-bold text-gray-900 mt-0.5">MCET Men’s Hockey Team Forward</h3>
+                        <p class="text-sm text-gray-600 mt-2">Played as forward player for the MCET Men’s Hockey Team, showcasing teamwork, agility, and competitive performance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-extrabold">Get In Touch With Me</h2>
+                    <p class="mt-4 text-gray-400 text-lg">
+                        I am open to full-stack web development roles, software engineering internships, and collaborative tech projects. Drop me a line!
+                    </p>
+                    <div class="mt-8 space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-purple-600/30 text-purple-400 rounded-xl flex items-center justify-center text-xl">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-400 font-semibold uppercase">Location</div>
+                                <div class="font-medium">Pollachi, Tamil Nadu, India</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-purple-600/30 text-purple-400 rounded-xl flex items-center justify-center text-xl">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-400 font-semibold uppercase">Email</div>
+                                <a href="mailto:nandhadheepan0215@gmail.com" class="font-medium hover:text-purple-400 transition">nandhadheepan0215@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-purple-600/30 text-purple-400 rounded-xl flex items-center justify-center text-xl">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-400 font-semibold uppercase">Phone</div>
+                                <a href="tel:+919342880215" class="font-medium hover:text-purple-400 transition">+91 9342880215</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 p-8 rounded-3xl border border-gray-700 shadow-xl">
+                    <form onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-300 mb-1">Your Name</label>
+                                <input type="text" placeholder="John Doe" required class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-xl text-white focus:outline-none focus:border-purple-500">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-300 mb-1">Your Email</label>
+                                <input type="email" placeholder="john@example.com" required class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-xl text-white focus:outline-none focus:border-purple-500">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-300 mb-1">Message</label>
+                                <textarea rows="4" placeholder="Hello Nandhadheepan, I would like to discuss a project..." required class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-xl text-white focus:outline-none focus:border-purple-500"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-3.5 bg-purple-600 hover:bg-purple-700 font-bold rounded-xl transition shadow-lg">
+                                Send Message <i class="fas fa-paper-plane ml-2"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-8 text-center text-gray-500 text-sm border-t border-gray-800">
+        <p>Copyright &copy; 2026 Nandhadheepan Subanesan. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Particles Canvas & Parallax Mouse Tracking Script -->
+    <script>
+        (function() {
+            const canvas = document.getElementById('hero-particles');
+            const container = document.getElementById('hero-bg-container');
+            const blob1 = document.getElementById('blob1');
+            const blob2 = document.getElementById('blob2');
+            const blob3 = document.getElementById('blob3');
+            if (!canvas || !container) return;
+            const ctx = canvas.getContext('2d');
+
+            let width = canvas.width = container.offsetWidth;
+            let height = canvas.height = container.offsetHeight;
+
+            window.addEventListener('resize', () => {
+                if (!container || !canvas) return;
+                width = canvas.width = container.offsetWidth;
+                height = canvas.height = container.offsetHeight;
+            });
+
+            // Color Palette: Primary (#7C3AED), Secondary (#4F46E5), Accent (#06B6D4)
+            const particleColors = [
+                'rgba(124, 58, 237, 0.35)',
+                'rgba(79, 70, 229, 0.30)',
+                'rgba(6, 182, 212, 0.30)'
+            ];
+
+            const particles = Array.from({ length: 32 }, () => ({
+                x: Math.random() * width,
+                y: Math.random() * height,
+                radius: Math.random() * 2 + 1,
+                color: particleColors[Math.floor(Math.random() * particleColors.length)],
+                vx: (Math.random() - 0.5) * 0.25,
+                vy: -Math.random() * 0.35 - 0.1,
+                alpha: Math.random() * 0.5 + 0.2,
+                fadeSpeed: Math.random() * 0.004 + 0.002,
+                growing: Math.random() > 0.5
+            }));
+
+            let mouseX = width / 2;
+            let mouseY = height / 2;
+            let targetMouseX = width / 2;
+            let targetMouseY = height / 2;
+
+            document.addEventListener('mousemove', (e) => {
+                const rect = container.getBoundingClientRect();
+                targetMouseX = e.clientX - rect.left;
+                targetMouseY = e.clientY - rect.top;
+            });
+
+            function render() {
+                mouseX += (targetMouseX - mouseX) * 0.04;
+                mouseY += (targetMouseY - mouseY) * 0.04;
+
+                const normX = (mouseX - width / 2) / (width / 2);
+                const normY = (mouseY - height / 2) / (height / 2);
+
+                if (blob1) blob1.style.transform = `translate3d(${normX * 25}px, ${normY * 25}px, 0)`;
+                if (blob2) blob2.style.transform = `translate3d(${normX * -30}px, ${normY * -30}px, 0)`;
+                if (blob3) blob3.style.transform = `translate3d(${normX * 20}px, ${normY * -20}px, 0)`;
+
+                ctx.clearRect(0, 0, width, height);
+
+                particles.forEach(p => {
+                    p.x += p.vx;
+                    p.y += p.vy;
+
+                    if (p.y < -10) {
+                        p.y = height + 10;
+                        p.x = Math.random() * width;
+                    }
+                    if (p.x < -10) p.x = width + 10;
+                    if (p.x > width + 10) p.x = -10;
+
+                    if (p.growing) {
+                        p.alpha += p.fadeSpeed;
+                        if (p.alpha >= 0.7) p.growing = false;
+                    } else {
+                        p.alpha -= p.fadeSpeed;
+                        if (p.alpha <= 0.15) p.growing = true;
+                    }
+
+                    const offsetX = (p.x - mouseX) * 0.015;
+                    const offsetY = (p.y - mouseY) * 0.015;
+
+                    ctx.beginPath();
+                    ctx.arc(p.x + offsetX, p.y + offsetY, p.radius, 0, Math.PI * 2);
+                    ctx.fillStyle = p.color;
+                    ctx.globalAlpha = p.alpha;
+                    ctx.fill();
+                });
+
+                requestAnimationFrame(render);
+            }
+
+            render();
+        })();
+    </script>
+</body>
+</html>
